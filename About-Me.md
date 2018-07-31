@@ -1,6 +1,12 @@
-Welcome to the kj-park.github.io wiki!
+# Welcome to the kj-park.github.io wiki!
 
-- Work as the Customer-visible engineer of consult/support resolution and find a challenging and responsible position that will utilize and enhance my knowledge and skills.
+I've spent decades working on designing, deploying, technical supporting Microsoft Windows Server and Exchange, including the Microsoft Back-Office Products and Office 365, Azure.
+
+And, I love PowerShell...
+
+# Profile Summary
+
+Work as the Customer-visible engineer of consult/support resolution and find a challenging and responsible position that will utilize and enhance my knowledge and skills.
 
 - Manage the project of the Design and Migration, Deploy the Active Directory and Exchange, Skype for Business Infra for CU. and work as the main technical architecture/project manager.
 
