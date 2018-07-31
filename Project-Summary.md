@@ -1,5 +1,3 @@
-# Project Portfolio
-
 ## Smart Work 2th~3th project (Upgrade and Migration the Exchange and Skype for Business) for Hanwha Group
 >2016.11 ~ 2018.02 
 
