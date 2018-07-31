@@ -11,8 +11,8 @@ Welcome to the kj-park.github.io wiki!
 
 - Solid knowledge about the most services' internal logic of the Windows Server and Fluent Experience of troubleshooting the issues which are related to Windows Server Technologies. 
 
-Knowledge about MS-SQL, Exchange, Skype for Business, System Center and Forefront
+- Knowledge about MS-SQL, Exchange, Skype for Business, System Center and Forefront
 
-English communication skill for discussing technical issues in reading and writing. 
+- English communication skill for discussing technical issues in reading and writing. 
 
-Understand and write the code about WMI, ADSI, Windows Powershell Module, Office 365, and Azure
+- Understand and write the code about WMI, ADSI, Windows Powershell Module, Office 365, and Azure
